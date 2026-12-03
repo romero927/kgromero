@@ -278,8 +278,6 @@ const translations = {
         { name: "Hacker News (YCombinator)", href: "https://news.ycombinator.com/" },
         { name: "Dev.to", href: "https://dev.to/" },
         { name: "/r/programming", href: "https://www.reddit.com/r/programming/" },
-        { name: "The Pragmatic Engineer", href: "https://newsletter.pragmaticengineer.com/" },
-        { name: "LeadDev", href: "https://leaddev.com/" },
       ],
     },
   },
