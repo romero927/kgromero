@@ -247,9 +247,9 @@ const translations = {
           link: "https://github.com/romero927/lookout",
         },
         {
-          name: "(Rust) symdex",
+          name: "(Rust) aindex",
           description: "Fast tree-sitter symbol index: find definitions and references, and see which callers a git diff might affect.",
-          link: "https://github.com/romero927/symdex",
+          link: "https://github.com/romero927/aindex",
         },
         {
           name: "(React) Scordle",
