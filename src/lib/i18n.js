@@ -247,6 +247,11 @@ const translations = {
           link: "https://github.com/romero927/lookout",
         },
         {
+          name: "(Rust) symdex",
+          description: "Fast tree-sitter symbol index: find definitions and references, and see which callers a git diff might affect.",
+          link: "https://github.com/romero927/symdex",
+        },
+        {
           name: "(React) Scordle",
           description: "Timed word-guessing game with scoring and stats. Play it at scordle.xyz.",
           link: "https://github.com/romero927/Scordle",
@@ -271,7 +276,6 @@ const translations = {
       favoriteBlogs: "Favorite Tech Resources",
       blogs: [
         { name: "Hacker News (YCombinator)", href: "https://news.ycombinator.com/" },
-        { name: "Lobste.rs", href: "https://lobste.rs/" },
         { name: "Dev.to", href: "https://dev.to/" },
         { name: "/r/programming", href: "https://www.reddit.com/r/programming/" },
         { name: "The Pragmatic Engineer", href: "https://newsletter.pragmaticengineer.com/" },
